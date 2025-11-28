@@ -1,0 +1,1 @@
+export const OPENAI_KEY = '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';
